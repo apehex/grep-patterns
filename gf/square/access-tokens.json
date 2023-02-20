@@ -1,0 +1,6 @@
+{
+    "flags": "-oEarHn",
+    "patterns": [
+        "sq0atp-[0-9A-Za-z\\-_]{22}"
+    ]
+}

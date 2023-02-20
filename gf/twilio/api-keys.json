@@ -1,0 +1,6 @@
+{
+    "flags": "-oEarHn",
+    "patterns": [
+        "SK[0-9a-fA-F]{32}"
+    ]
+}
